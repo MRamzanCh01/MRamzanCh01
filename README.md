@@ -87,7 +87,7 @@ My goal is to build projects that are lightweight, easy to use, and open for eve
 
 <a href="https://mainroute-core.github.io/">
 
-<img src="./images/MRamzanCh/MRC_Nuca.png" width="110">
+<img src="./images/MRamzanCh/MRC%20Nuca.png" width="110">
 
 ### MainRoute Core
 
@@ -232,7 +232,7 @@ I'm always interested in collaborating on projects related to:
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=MegaMind-Solution&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=MRamzanCh01&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 <img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge"/>
 <img src="https://img.shields.io/github/followers/MRamzanCh01?style=for-the-badge&logo=github"/>
 <img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge"/>
