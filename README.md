@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=F44234&section=header&text=M+Ramzan+Ch&fontColor=FFFFFF&fontSize=70&fontAlignY=40&animation=fadeIn&desc=Simple+%E2%80%A2+Smart+%E2%80%A2+Scalable&descSize=50&descAlignY=60"
+    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=F44234&section=header&text=M+Ramzan+Ch&fontColor=FFFFFF&fontSize=70&fontAlignY=40&animation=fadeIn&desc=Simple+%E2%80%A2+Smart+%E2%80%A2+Scalable&descSize=35&descAlignY=60"
     width="100%"
     alt="Banner"/>
 </p>
@@ -232,11 +232,11 @@ I'm always interested in collaborating on projects related to:
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=MRamzanCh01&label=Profile%20Views&color=&color=F44234&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=MRamzanCh01&label=Profile%20Views&style=for-the-badge&color=&color=F44234&logo=eye"/>
 <img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge"/>
 <img src="https://img.shields.io/github/followers/MRamzanCh01?style=for-the-badge&color=F44234&logo=github"/>
-<img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge&color=F44234"/>
-<img src="https://img.shields.io/github/stars/MRamzanCh01?style=for-the-badge&logo=github&color=F44234"/>
+<img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/github/stars/MRamzanCh01?style=for-the-badge&color=f44234&logo=github"/>
 
 </p>
 
@@ -254,6 +254,6 @@ I'm always interested in collaborating on projects related to:
 
 *"Keep learning, keep building, and keep sharing."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=F44234&section=footer&reversal=true&fontColor=FFFFFF&animation=fadeIn&desc=Do+What+Is+Good+%E2%80%A2+Not+What+Is+Easy&descSize=45&descAlignY=70"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=F44234&section=footer&reversal=true&fontColor=FFFFFF&animation=fadeIn&desc=Do+What+Is+Good+%E2%80%A2+Not+What+Is+Easy&descSize=35&descAlignY=70"/>
 
 </div>
