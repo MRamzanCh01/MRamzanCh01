@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=F44234&fontColor=ffffff&text=M%20Ramzan%20Ch&fontSize=55&fontAlignY=38&desc=Simple%20•%20Smart%20•%20Scalable%0ADo%20What%20That%20Is%20Good%0ANot%20What%20Is%20Easy&descAlignY=60&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=F44234&fontColor=ffffff&text=M%20Ramzan%20Ch&fontSize=55&fontAlignY=38&desc=Simple%20•%20Smart%20•%20Scalable&descAlignY=60&animation=fadeIn"
     width="100%"
     alt="Banner"/>
 </p>
@@ -254,6 +254,6 @@ I'm always interested in collaborating on projects related to:
 
 *"Keep learning, keep building, and keep sharing."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F44234&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F44234&height=120&desc=Do%20What%20That%20Is%20Good%0ANot%20What%20Is%20Easy&section=footer"/>
 
 </div>
