@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=F44234&fontColor=f44234&text=M%20Ramzan%20Ch&fontSize=55&fontAlignY=38&desc=Web%20Developer%20•%20UI%20Designer%20•%20Open%20Source&descAlignY=60&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=F44234&fontColor=ffffff&text=M%20Ramzan%20Ch&fontSize=55&fontAlignY=38&desc=Web%20Developer%20•%20UI%20Designer%20•%20Open%20Source&descAlignY=60&animation=fadeIn"
     width="100%"
     alt="Banner"/>
 </p>
