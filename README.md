@@ -14,7 +14,7 @@
 
 <div align="center">
 
-![](https://img.shields.io/badge/Web%20Developer-0A66C2?style=for-the-badge)![%2D%2D%2D%2D%2D%2D](https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge)![](https://img.shields.io/badge/UI%20Designer-FF4088?style=for-the-badge)![%2D%2D%2D%2D%2D%2D](https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge)![](https://img.shields.io/badge/Open%20Source-3FB950?style=for-the-badge)![%2D%2D%2D%2D%2D%2D](https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge)![](https://img.shields.io/badge/Automation-FF9800?style=for-the-badge)
+![](https://img.shields.io/badge/Software%20%20Developer-f44234?style=for-the-badge)![%2D%2D%2D%2D%2D%2D](https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge)![](https://img.shields.io/badge/UI%2fUX%20Designer-f44234?style=for-the-badge)![%2D%2D%2D%2D%2D%2D](https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge)![](https://img.shields.io/badge/Open%20Source-f44234?style=for-the-badge)![%2D%2D%2D%2D%2D%2D](https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge)![](https://img.shields.io/badge/Automation-f44234?style=for-the-badge)
 
 </div>
 
@@ -27,12 +27,12 @@ Hi <img src="https://em-content.zobj.net/source/microsoft-teams/363/waving-hand_
 </h1>
 
 <p align="center">
-A passionate <b>Web Developer</b>, <b>UI Designer</b>, and <b>Open Source Enthusiast</b><br>
-Building lightweight applications, browser extensions, automation tools, and modern web experiences.
+A passionate <b>Software Developer</b>, <b>UI Designer</b>, and <b>Open Source Enthusiast</b><br>
+Building lightweight softwares+applications, browser extensions, automation tools, and modern web experiences.
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&center=true&vCenter=true&width=700&lines=Web+Developer;UI+Designer;Open+Source+Contributor;JavaScript+Developer;Building+Tools+That+Solve+Real+Problems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&center=true&vCenter=true&width=700&color=F44234  &lines=Software+&+App+Developer;Web+Developer+&+Designer;UI/UX+Designer;Open+Source+Contributor;Softwar+Ethiest+& Open+Source+Lover;Building+Tools+That+Solve+Real+Problems;Provide+Enterprise+Solutions;" alt="M Ramzan Ch's Tagelines Typing SVG" />
 </p>
 
 ---
@@ -152,7 +152,7 @@ I'm always interested in collaborating on projects related to:
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,php,git,github,vscode,markdown,npm&perline=10" />
+<img src="https://skillicons.dev/icons?i=Kotlin,html,css,js,json,xml,googlesheets,appscrips,ts,rust,bash,cmd,cli, python,xamp,antigravity,nodejs,php,git,github,vscode,markdown,npm&perline=10" />
 
 </p>
 
@@ -232,11 +232,11 @@ I'm always interested in collaborating on projects related to:
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=MRamzanCh01&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=MRamzanCh01&label=Profile%20Views&color=&color=F44234&style=for-the-badge"/>
 <img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/MRamzanCh01?style=for-the-badge&logo=github"/>
-<img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/github/stars/MRamzanCh01?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/github/followers/MRamzanCh01?style=for-the-badge&color=F44234&logo=github"/>
+<img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge&color=F44234"/>
+<img src="https://img.shields.io/github/stars/MRamzanCh01?style=for-the-badge&logo=github&color=F44234"/>
 
 </p>
 
