@@ -32,7 +32,7 @@ Building lightweight softwares+applications, browser extensions, automation tool
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&center=true&vCenter=true&width=700&color=F44234  &lines=Software+&+App+Developer;Web+Developer+&+Designer;UI/UX+Designer;Open+Source+Contributor;Softwar+Ethiest+& Open+Source+Lover;Building+Tools+That+Solve+Real+Problems;Provide+Enterprise+Solutions;" alt="M Ramzan Ch's Tagelines Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&center=true&vCenter=true&width=700&color=F44234&lines=Software+Developer;Web+Developer+%26+Designer;UI%2fUX+Designer;Open+Source+Contributor;Softwar+Ethiest+&+Open+Source+Lover;Building+Tools+That+Solve+Real+Problems;Provide+Enterprise+Solutions;" alt="M Ramzan Ch's Tagelines Typing SVG" />
 </p>
 
 ---
