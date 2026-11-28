@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=M%20Ramzan%20Ch&fontSize=55&fontAlignY=38&desc=Web%20Developer%20•%20UI%20Designer%20•%20Open%20Source&descAlignY=60&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=F44234&text=M%20Ramzan%20Ch&fontSize=55&fontAlignY=38&desc=Web%20Developer%20•%20UI%20Designer%20•%20Open%20Source&descAlignY=60&animation=fadeIn"
     width="100%"
     alt="Banner"/>
 </p>
@@ -209,19 +209,19 @@ I'm always interested in collaborating on projects related to:
 <p align="center">
 
 <a href="https://github.com/MRamzanCh01">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-f44234?style=for-the-badge&logo=github"/>
 </a>
 <img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge"/>
 <a href="https://www.linkedin.com/in/mramzanch">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-f44234?style=for-the-badge&logo=linkedin"/>
 </a>
 <img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge"/>
 <a href="https://facebook.com/mramzanch01">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook"/>
+<img src="https://img.shields.io/badge/Facebook-f44234?style=for-the-badge&logo=facebook"/>
 </a>
 <img src="https://img.shields.io/badge/%2D%2D%2D%2D%2D%2D-000000?style=for-the-badge"/>
 <a href="https://x.com/rm4814691">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=X"/>
+<img src="https://img.shields.io/badge/X-f44234?style=for-the-badge&logo=X"/>
 </a>
 
 </p>
@@ -254,6 +254,6 @@ I'm always interested in collaborating on projects related to:
 
 *"Keep learning, keep building, and keep sharing."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F44234&height=120&section=footer"/>
 
 </div>
